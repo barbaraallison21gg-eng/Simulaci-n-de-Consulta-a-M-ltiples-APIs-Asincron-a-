@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulación de APIs - Asincronía JS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .instrucciones {
+            background-color: #e8f4fd;
+            padding: 15px;
+            border-left: 5px solid #3498db;
+            margin: 20px 0;
+        }
+        code { background: #eee; padding: 2px 5px; border-radius: 4px; }
+        .footer { margin-top: 30px; font-size: 0.9em; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Simulación de Consulta a APIs</h1>
+        
+        <p>Este proyecto demuestra tres formas de manejar la asincronía en JavaScript:</p>
+        <ul>
+            <li><strong>Callbacks:</strong> La forma clásica (y propensa al <em>Callback Hell</em>).</li>
+            <li><strong>Promesas:</strong> Un enfoque más limpio y encadenable.</li>
+            <li><strong>Async/Await:</strong> Sintaxis moderna y legible.</li>
+        </ul>
+
+        <div class="instrucciones">
+            <strong>Instrucciones:</strong> Para ver la simulación en funcionamiento, haz clic derecho en esta página, selecciona "Inspeccionar" y ve a la pestaña <strong>Consola</strong>.
+        </div>
+
+        <h3>Orden de las operaciones:</h3>
+        <ol>
+            <li>Obtener Usuario (ID: 1)</li>
+            <li>Obtener sus Posts</li>
+            <li>Obtener comentarios del primer Post</li>
+        </ol>
+        
+        <div class="footer">
+            Entregable - Ejercicio de Asincronía JavaScript
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
